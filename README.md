@@ -1,3 +1,9 @@
+# 📊 Super Store Sales Dashboard | Power BI
+
+## Dashboard Preview
+
+![Super Store Sales Dashboard](Dashboard.png)
+
 📊 Super Store Sales Analysis Dashboard | Power BI
 
 An interactive business intelligence dashboard to analyse sales, profit, customer segments and regional performance.
